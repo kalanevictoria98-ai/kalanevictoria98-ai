@@ -1,6 +1,6 @@
 # Hi there, I'm Victoria! 🛡️⚡
 
-I am an **Assistant Process Controller** transitioning into **Offensive Security and Operational Technology (OT/ICS) Security**. Leveraging 2+ years of hands-on plant operations experience and intensive cybersecurity engineering training, I bridge the gap between industrial safety compliance and cyber threat mitigation.
+I am an **Assistant Process Controller** transitioning into **Offensive Security and Operational Technology (OT/ICS) Security**. Leveraging 2+ years of hands-on plant operations experience and intensive cybersecurity training, I bridge the gap between industrial safety compliance and cyber threat mitigation.
 
 ---
 
