@@ -49,4 +49,4 @@ With a background in chemical engineering and industrial process automation, I b
 * **Email:** kalanevictoria98@gmail.com 
 
 ---
-*Open to Junior Pentester, SOC Analyst, and OT Security internship roles.*
+*Open to Junior Penetration Tester, SOC Analyst, and OT Security internship roles.*
